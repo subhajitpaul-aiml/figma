@@ -529,12 +529,13 @@ svg {
 }
 
 .float-card-trusted {
-  left: 6%;
-  bottom: 30%;
+  left: 7%;
+  bottom: 32%;
   display: flex;
   align-items: center;
-  gap: 14px;
-  padding: 15px 22px;
+  gap: 16px;
+  padding: 16px 26px;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.88) 0%, #ffffff 42%, #ffffff 100%);
 }
 
 .trusted-icon-wrap {
@@ -570,12 +571,12 @@ svg {
 
 .float-card-rating {
   left: 46%;
-  top: 29%;
+  top: 27%;
   display: flex;
   align-items: center;
   gap: 14px;
   padding: 16px 24px;
-  background: linear-gradient(90deg, rgba(255, 255, 255, 0.92) 0%, #ffffff 42%, #ffffff 100%);
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.88) 0%, #ffffff 42%, #ffffff 100%);
 }
 
 .rating-score {
