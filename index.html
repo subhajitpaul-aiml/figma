@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simplifying Compliance For Research Analysts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ================= HEADER & NAVIGATION ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="Brand Home">
+        <svg class="brand-icon" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <clipPath id="brand-lens-clip">
+              <circle cx="18" cy="18" r="11.4" />
+            </clipPath>
+          </defs>
+          <circle cx="18" cy="18" r="13" fill="#FFFFFF" stroke="#4356D6" stroke-width="3.4" />
+          <g clip-path="url(#brand-lens-clip)">
+            <rect x="6.5" y="21.5" width="4.4" height="10" fill="#20398B" />
+            <rect x="11.9" y="18.2" width="4.6" height="13.3" fill="#20398B" />
+            <rect x="17.5" y="14.5" width="4.8" height="17" fill="#4356D6" />
+            <rect x="23.3" y="10.8" width="4.8" height="20.7" fill="#20398B" />
+          </g>
+          <path d="M27.8 26.8L38.4 36.6C39.6 37.8 39.6 39.6 38.4 40.7C37.2 41.8 35.4 41.8 34.3 40.5L25.4 29.2L27.8 26.8Z" fill="#20398B" />
+        </svg>
+        <span class="brand-text">Logo</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link is-active">Home</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#services" class="nav-link">Our Services</a></li>
+          <li><a href="#pricing" class="nav-link">Pricing</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary btn-contact-header">
+          <svg class="btn-icon" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path
+              d="M4.2 3.2C4.5 2.9 5 2.9 5.3 3.2L7.4 5.3C7.7 5.6 7.7 6.1 7.4 6.4L6.1 7.7C6.8 9.2 8 10.6 9.5 11.7C10.1 12.2 10.8 12.6 11.5 12.9L12.8 11.6C13.1 11.3 13.6 11.3 13.9 11.6L16 13.7C16.3 14 16.3 14.5 16 14.8L14.6 16.2C13.9 16.9 12.8 17.2 11.8 16.9C8.2 15.8 5.2 13 3.8 9.4C3.3 8.1 3.3 6.5 4.1 5.4L4.2 3.2Z"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linejoin="round"
+            />
+          </svg>
+          <span>Contact Us</span>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuOpenBtn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M4 6.5H20" stroke="#1E1E1E" stroke-width="2" stroke-linecap="round" />
+            <path d="M4 12H20" stroke="#1E1E1E" stroke-width="2" stroke-linecap="round" />
+            <path d="M4 17.5H20" stroke="#1E1E1E" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= TABLET / MOBILE SLIDE-OVER DRAWER ================= -->
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside
+    class="mobile-drawer"
+    id="mobileDrawer"
+    aria-label="Mobile Navigation"
+    aria-hidden="true"
+  >
+    <div class="drawer-header">
+      <a href="#home" class="brand-logo" aria-label="Brand Home">
+        <svg class="brand-icon" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <clipPath id="brand-lens-clip-drawer">
+              <circle cx="18" cy="18" r="11.4" />
+            </clipPath>
+          </defs>
+          <circle cx="18" cy="18" r="13" fill="#FFFFFF" stroke="#4356D6" stroke-width="3.4" />
+          <g clip-path="url(#brand-lens-clip-drawer)">
+            <rect x="6.5" y="21.5" width="4.4" height="10" fill="#20398B" />
+            <rect x="11.9" y="18.2" width="4.6" height="13.3" fill="#20398B" />
+            <rect x="17.5" y="14.5" width="4.8" height="17" fill="#4356D6" />
+            <rect x="23.3" y="10.8" width="4.8" height="20.7" fill="#20398B" />
+          </g>
+          <path d="M27.8 26.8L38.4 36.6C39.6 37.8 39.6 39.6 38.4 40.7C37.2 41.8 35.4 41.8 34.3 40.5L25.4 29.2L27.8 26.8Z" fill="#20398B" />
+        </svg>
+        <span class="brand-text">Logo</span>
+      </a>
+      <button
+        type="button"
+        class="drawer-close"
+        id="menuCloseBtn"
+        aria-label="Close navigation menu"
+      >
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M6 6L18 18M18 6L6 18" stroke="#4356D6" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </button>
+    </div>
+
+    <nav class="drawer-nav" aria-label="Drawer Navigation">
+      <ul class="drawer-list">
+        <li>
+          <a href="#home" class="drawer-link is-active">
+            <svg class="drawer-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z" />
+            </svg>
+            <span>Home</span>
+          </a>
+        </li>
+        <li>
+          <a href="#about" class="drawer-link">
+            <svg class="drawer-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd" />
+            </svg>
+            <span>About Us</span>
+          </a>
+        </li>
+        <li>
+          <a href="#services" class="drawer-link">
+            <svg class="drawer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="14.5" cy="7.5" r="2.2" />
+              <path d="M14.5 3.8v1M14.5 10.2v1M10.8 7.5h1M17.2 7.5h1M11.9 4.9l.7.7M16.4 9.4l.7.7M17.1 4.9l-.7.7M12.6 9.4l-.7.7" />
+              <path d="M4 15.5h4.2l3.8 1.5h4.5c1 0 1.8.8 1.5 1.8-.3.8-1.1 1.2-2 1.2H9.5l-5.5-1.5v-3z" />
+            </svg>
+            <span>Our Services</span>
+          </a>
+        </li>
+        <li>
+          <a href="#pricing" class="drawer-link">
+            <svg class="drawer-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd" d="M17.707 9.293a1 1 0 010 1.414l-7 7a1 1 0 01-1.414 0l-7-7A.997.997 0 012 10V5a3 3 0 013-3h5c.256 0 .512.098.707.293l7 7zM5 6a1 1 0 100-2 1 1 0 000 2z" clip-rule="evenodd" />
+            </svg>
+            <span>Pricing</span>
+          </a>
+        </li>
+        <li>
+          <a href="#faq" class="drawer-link">
+            <svg class="drawer-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd" d="M18 10c0 3.866-3.582 7-8 7a8.841 8.841 0 01-4.083-.98L2 17l1.338-3.123C2.493 12.767 2 11.434 2 10c0-3.866 3.582-7 8-7s8 3.134 8 7zM10 6a2 2 0 00-2 2 .75.75 0 001.5 0 .5.5 0 011 0c0 .276-.167.448-.534.677-.426.265-.966.65-1.016 1.323a.75.75 0 001.5.1c.02-.252.203-.42.556-.64.458-.286.994-.728.994-1.46a2 2 0 00-2-2zm0 7a.85.85 0 100-1.7.85.85 0 000 1.7z" clip-rule="evenodd" />
+            </svg>
+            <span>FAQ</span>
+          </a>
+        </li>
+        <li>
+          <a href="#contact" class="drawer-link">
+            <svg class="drawer-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path d="M5 3a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H5zm5 4a2 2 0 110 4 2 2 0 010-4zm-3.5 7.5a3.5 3.5 0 017 0v.5h-7v-.5z" />
+            </svg>
+            <span>Contact</span>
+          </a>
+        </li>
+      </ul>
+
+      <a href="#contact" class="btn btn-primary drawer-cta">Contact Us</a>
+    </nav>
+  </aside>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Simplifying<br class="desktop-br" />
+            <span class="highlight-word">
+              Compliance
+              <svg class="brush-underline" viewBox="0 0 360 18" fill="none" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <!-- Delicate upper brush whisker -->
+                <path d="M10 4.5C110 3.2 230 5.5 352 13.4" stroke="#6E7EE3" stroke-width="1.2" stroke-linecap="round" opacity="0.85" />
+                <!-- Main tapered brush stroke (thick left to fine wispy right tip) -->
+                <path d="M7 6.8C105 5.4 228 7.8 348 14.2C228 9.6 105 9.4 10 10.6C7.8 10.6 6.2 8.8 7 6.8Z" fill="#4356D6" />
+                <!-- Subtle lower feather stroke -->
+                <path d="M20 10.8C125 9.6 240 10.6 338 14.8" stroke="#4356D6" stroke-width="0.9" stroke-linecap="round" opacity="0.65" />
+              </svg>
+            </span><br class="tablet-only-br" />
+            For
+            <br class="desktop-mobile-br" />
+            Research Analysts
+          </h1>
+
+          <p class="hero-subtitle">
+            Stay Focused On Your Insights—We'll Handle The Compliance. Our Expert
+            Solutions Ensure Your Research Practices Meet Every Regulatory
+            Requirement With Confidence And Ease
+          </p>
+
+          <ul class="hero-checklist">
+            <li class="checklist-item">
+              <span class="check-badge" aria-hidden="true">
+                <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="14" cy="14" r="14" fill="#4356D6" />
+                  <path d="M7.6 14.5L11.6 18.5L20.4 9.7" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span>End-To-End Compliance Support</span>
+            </li>
+            <li class="checklist-item">
+              <span class="check-badge" aria-hidden="true">
+                <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="14" cy="14" r="14" fill="#4356D6" />
+                  <path d="M7.6 14.5L11.6 18.5L20.4 9.7" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span>Regulatory Filings Made Simple</span>
+            </li>
+            <li class="checklist-item">
+              <span class="check-badge" aria-hidden="true">
+                <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="14" cy="14" r="14" fill="#4356D6" />
+                  <path d="M7.6 14.5L11.6 18.5L20.4 9.7" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span>
+                Tailored Solutions For<br class="checklist-break" />
+                Independent Analysts &amp; Firms
+              </span>
+            </li>
+          </ul>
+
+          <div class="hero-cta-group">
+            <a href="#services" class="btn btn-primary btn-lg">Get Started</a>
+            <a href="#contact" class="btn btn-outline btn-lg">Book A Consultation</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <!-- Decorative Chevron Arrows -->
+          <div class="chevron-strip hero-chevrons" aria-hidden="true">
+            <svg viewBox="0 0 98 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <path id="chevron-item" d="M6.26 1.74L15.52 11L6.26 20.26A3.2 3.2 0 1 1 1.74 15.74L6.48 11L1.74 6.26A3.2 3.2 0 1 1 6.26 1.74Z" fill="#E2E2FF" />
+              </defs>
+              <use href="#chevron-item" x="0" />
+              <use href="#chevron-item" x="16" />
+              <use href="#chevron-item" x="32" />
+              <use href="#chevron-item" x="48" />
+              <use href="#chevron-item" x="64" />
+              <use href="#chevron-item" x="80" />
+            </svg>
+          </div>
+
+          <div class="hero-illustration-stage">
+            <!-- Soft lavender flat-bottom organic backdrop + outer contour lines + faint briefcase -->
+            <svg class="hero-blob-svg" viewBox="0 0 560 470" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <!-- Outer thin contour strokes -->
+              <path
+                d="M114 48C48 64 12 138 14 234C15 316 32 396 58 440"
+                stroke="#E4E4FC"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+              <path
+                d="M402 62C498 76 552 162 544 274C538 352 512 406 488 438"
+                stroke="#E4E4FC"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+              <!-- Main flat-bottom lavender organic blob -->
+              <path
+                d="M64 440C40 378 24 304 28 228C32 132 76 58 174 36C276 14 426 32 490 122C542 196 528 338 486 440H64Z"
+                fill="#F2F1FE"
+                fill-opacity="0.88"
+              />
+              <!-- Translucent background briefcase resting on flat bottom -->
+              <g transform="translate(372, 344)">
+                <path d="M32 14V7C32 3.7 34.7 1 38 1H64C67.3 1 70 3.7 70 7V14" stroke="#CFD2FC" stroke-width="3" fill="none" />
+                <rect x="0" y="14" width="102" height="82" rx="10" fill="#DFE1FD" />
+                <line x1="0" y1="45" x2="102" y2="45" stroke="#C5C8FB" stroke-width="1.8" />
+                <path d="M43 45V50C43 54.4 46.6 58 51 58C55.4 58 59 54.4 59 50V45" stroke="#C5C8FB" stroke-width="1.8" fill="none" />
+              </g>
+            </svg>
+
+            <!-- Standing Analyst Character Holding Laptop (exact pose & curved wide-leg trousers) -->
+            <svg class="hero-person-svg" viewBox="0 0 340 440" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Research analyst holding a laptop">
+              <!-- Back hair flowing behind shoulder -->
+              <path d="M180 34C202 32 214 50 214 70C214 88 224 102 226 114C214 120 200 108 194 92L180 34Z" fill="#15183B" />
+              <!-- Neck -->
+              <path d="M167 74H184V96C184 101 167 101 167 96V74Z" fill="#FAB491" />
+              <!-- Face (3/4 left profile) -->
+              <path d="M154 52C154 41 168 37 180 42C189 46 193 58 190 70C188 78 180 82 171 82C160 82 153 73 154 52Z" fill="#FDBFA0" />
+              <!-- Hair front swoop & ear -->
+              <path d="M153 48C153 36 168 30 184 32C197 34 205 44 202 58C197 54 191 54 185 58C180 52 170 50 160 50C156 50 154 49 153 48Z" fill="#15183B" />
+              <circle cx="187" cy="62" r="4.2" fill="#FDBFA0" />
+              <path d="M186 60C188 60 189 62 187 64" stroke="#D9886B" stroke-width="1.1" stroke-linecap="round" />
+              <!-- Blush & Facial details -->
+              <circle cx="171" cy="67" r="4.2" fill="#F29B80" opacity="0.72" />
+              <path d="M157 55C159 54 162 54 163 55" stroke="#15183B" stroke-width="1.2" stroke-linecap="round" />
+              <path d="M166 55C168 54 170 54 172 55" stroke="#15183B" stroke-width="1.2" stroke-linecap="round" />
+              <circle cx="160" cy="59" r="1.3" fill="#15183B" />
+              <circle cx="168" cy="59" r="1.3" fill="#15183B" />
+              <path d="M158 61L156 66L160 66" stroke="#D9886B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M160 70C162 73 166 73 167 70H160Z" fill="#FFFFFF" />
+
+              <!-- Right arm (viewer's right): down then bent straight up gesturing -->
+              <path d="M196 104L194 146C194 156 202 162 210 158C217 154 220 144 220 132L218 88L232 82C235 81 236 78 233 77L222 76L219 68C217 65 214 66 214 69L212 78L204 81L204 130L196 104Z" fill="#FDBFA0" />
+              <path d="M204 80C202 78 204 74 208 74L216 72L222 82L216 90L204 88V80Z" fill="#FDBFA0" />
+
+              <!-- Navy T-shirt with wide scoop neck -->
+              <path d="M138 89C145 86 155 83 161 83C166 89 180 90 186 83C196 84 206 87 212 92L218 124L198 127L196 120L196 172H144L142 126L127 125L138 89Z" fill="#15183B" />
+              <!-- Chest pocket -->
+              <path d="M174 108H188V119C188 122.5 181 125 181 125C181 125 174 122.5 174 119V108Z" stroke="#6E7BE0" stroke-width="1.3" fill="none" />
+
+              <!-- Left arm (viewer's left) bent holding laptop -->
+              <path d="M128 126L114 146C108 154 112 166 122 168L158 164L158 154L126 156L136 130L128 126Z" fill="#FDBFA0" />
+              <ellipse cx="122" cy="156" rx="8" ry="5" transform="rotate(-12 122 156)" fill="#EE9E7E" opacity="0.65" />
+
+              <!-- Open Laptop -->
+              <path d="M68 112L126 114L140 156H86L68 112Z" fill="#4658DF" />
+              <path d="M124 156H164C166 156 167 159 164 161H92L86 156H124Z" fill="#FFFFFF" />
+
+              <!-- Waistband shadow -->
+              <path d="M144 170H196L197 179H143L144 170Z" fill="#3240A8" />
+
+              <!-- Curved Wide-Leg Balloon Indigo Trousers -->
+              <path
+                d="M143 179H197C208 228 228 308 242 362C244 374 224 388 202 384C192 344 182 296 177 254C178 306 177 354 174 392C168 400 144 401 136 392C132 344 134 252 143 179Z"
+                fill="#4658DF"
+              />
+              <!-- Inner trouser crease lines -->
+              <path d="M158 214L177 218L177 254" stroke="#151C5B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+              <path d="M188 188C200 246 218 318 232 372" stroke="#151C5B" stroke-width="1.4" stroke-linecap="round" fill="none" />
+
+              <!-- Left Sock & Flat Shoe -->
+              <path d="M146 396H166V411H145L146 396Z" fill="#15183B" />
+              <line x1="146" y1="402" x2="166" y2="402" stroke="#5360A8" stroke-width="1.2" />
+              <path d="M145 411H166V429H126C124 426 128 422 135 419L145 411Z" fill="#15183B" />
+              <path d="M132 424C142 421 154 421 164 423" stroke="#FFFFFF" stroke-width="1" opacity="0.65" fill="none" />
+
+              <!-- Right Sock & Angled Shoe -->
+              <path d="M210 383L228 377L234 394L216 400L210 383Z" fill="#15183B" />
+              <line x1="212" y1="389" x2="230" y2="383" stroke="#5360A8" stroke-width="1.2" />
+              <path d="M216 400L234 394L242 411L210 432C207 430 207 424 211 416L216 400Z" fill="#15183B" />
+              <path d="M213 422C220 416 229 412 238 410" stroke="#FFFFFF" stroke-width="1" opacity="0.65" fill="none" />
+            </svg>
+
+            <!-- Floating Card: Trusted By 250+ Professionals -->
+            <div class="float-card float-card-trusted">
+              <div class="trusted-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 44 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M14 9V6C14 4.3 15.3 3 17 3H27C28.7 3 30 4.3 30 6V9" stroke="#4356D6" stroke-width="2.6" stroke-linecap="round" />
+                  <rect x="4" y="9" width="36" height="26" rx="5" fill="#4356D6" />
+                  <path d="M4 18.5C15 23.5 29 23.5 40 18.5" stroke="#FFFFFF" stroke-width="1.6" />
+                  <rect x="19" y="18.5" width="6" height="5" rx="1" fill="#FFFFFF" />
+                </svg>
+              </div>
+              <div class="trusted-text">
+                <span class="trusted-label">Trusted By</span>
+                <span class="trusted-count">250+</span>
+                <span class="trusted-sub">Professionals</span>
+              </div>
+            </div>
+
+            <!-- Floating Card: 4.8 Clients Rating -->
+            <div class="float-card float-card-rating">
+              <span class="rating-score">4.8</span>
+              <div class="rating-details">
+                <div class="rating-stars" aria-label="5 out of 5 stars">
+                  <svg viewBox="0 0 16 16" fill="#FFAA05" aria-hidden="true"><path d="M8 1.3l2.06 4.18 4.61.67-3.33 3.25.79 4.6L8 11.83 3.87 14l.79-4.6L1.33 6.15l4.61-.67L8 1.3z"/></svg>
+                  <svg viewBox="0 0 16 16" fill="#FFAA05" aria-hidden="true"><path d="M8 1.3l2.06 4.18 4.61.67-3.33 3.25.79 4.6L8 11.83 3.87 14l.79-4.6L1.33 6.15l4.61-.67L8 1.3z"/></svg>
+                  <svg viewBox="0 0 16 16" fill="#FFAA05" aria-hidden="true"><path d="M8 1.3l2.06 4.18 4.61.67-3.33 3.25.79 4.6L8 11.83 3.87 14l.79-4.6L1.33 6.15l4.61-.67L8 1.3z"/></svg>
+                  <svg viewBox="0 0 16 16" fill="#FFAA05" aria-hidden="true"><path d="M8 1.3l2.06 4.18 4.61.67-3.33 3.25.79 4.6L8 11.83 3.87 14l.79-4.6L1.33 6.15l4.61-.67L8 1.3z"/></svg>
+                  <svg viewBox="0 0 16 16" fill="#FFAA05" aria-hidden="true"><path d="M8 1.3l2.06 4.18 4.61.67-3.33 3.25.79 4.6L8 11.83 3.87 14l.79-4.6L1.33 6.15l4.61-.67L8 1.3z"/></svg>
+                </div>
+                <span class="rating-label">Clients Rating</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHY COMPLIANCE MATTERS SECTION ================= -->
+    <section class="why-section" id="about">
+      <div class="container">
+        <div class="why-header-grid">
+          <h2 class="why-title">
+            Why <span class="text-accent">Compliance Matters</span><br class="desktop-br" />
+            For<br class="tablet-only-br" /> Research Analysts
+          </h2>
+          <p class="why-description">
+            In Today's Regulatory Environment, Even A Small Oversight Can Lead To
+            Penalties, Reputational Risks, And Loss Of Client Trust. We Help
+            Research Analysts And Firms Navigate Complex Compliance Requirements
+            So They Can Focus On Delivering High-Quality Research Without Worry.
+          </p>
+        </div>
+
+        <div class="why-body-grid">
+          <div class="why-visual">
+            <!-- Curly arrow top-right -->
+            <svg class="curly-arrow-svg" viewBox="0 0 64 106" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path
+                d="M40 4C48 16 46 31 32 34C22 36 18 28 26 24C36 20 50 32 48 48C46 60 32 62 26 57C20 52 24 44 34 45C46 47 52 64 42 80C35 90 25 97 16 101"
+                stroke="#B3BDF8"
+                stroke-width="2.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path d="M18 82L15 102L36 93" stroke="#B3BDF8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+
+            <!-- Dashboard + Seated Analyst + Potted Plant (1:1 Figma detail) -->
+            <svg class="why-illustration-svg" viewBox="0 0 500 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Research analyst reviewing compliance analytics dashboard">
+              <defs>
+                <filter id="dash-shadow" x="45" y="6" width="410" height="275" filterUnits="userSpaceOnUse">
+                  <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#22328C" flood-opacity="0.06" />
+                </filter>
+              </defs>
+
+              <!-- Dashboard blue left+bottom offset border -->
+              <rect x="64" y="24" width="356" height="232" rx="12" fill="#0D7DE5" />
+              <!-- Dashboard white card -->
+              <rect x="74" y="16" width="356" height="230" rx="10" fill="#FFFFFF" filter="url(#dash-shadow)" />
+
+              <!-- Pie Chart (Top Left) -->
+              <circle cx="144" cy="80" r="40" fill="#FFFFFF" stroke="#5354C2" stroke-width="1.3" />
+              <path d="M144 80L144 40A40 40 0 0 1 180 63L144 80Z" fill="#0D7DE5" />
+
+              <!-- 4 Pairs of Horizontal Status Bars (Bottom Left) -->
+              <rect x="104" y="136" width="22" height="5" rx="2.5" fill="#3B3DBA" />
+              <rect x="104" y="144" width="36" height="5" rx="2.5" fill="#3B3DBA" />
+
+              <rect x="104" y="158" width="20" height="5" rx="2.5" fill="#3B3DBA" />
+              <rect x="104" y="166" width="36" height="5" rx="2.5" fill="#3B3DBA" />
+
+              <rect x="104" y="180" width="22" height="5" rx="2.5" fill="#3B3DBA" />
+              <rect x="104" y="188" width="36" height="5" rx="2.5" fill="#3B3DBA" />
+
+              <rect x="104" y="202" width="20" height="5" rx="2.5" fill="#3B3DBA" />
+              <rect x="104" y="210" width="36" height="5" rx="2.5" fill="#3B3DBA" />
+
+              <!-- Metric Header & 50 / 100 -->
+              <rect x="198" y="38" width="36" height="5.5" rx="2.7" fill="#0D7DE5" />
+              <rect x="198" y="48" width="60" height="5.5" rx="2.7" fill="#3B3DBA" />
+              <rect x="198" y="58" width="58" height="5.5" rx="2.7" fill="#3B3DBA" />
+              <text x="198" y="82" fill="#3B3DBA" font-family="Roboto, sans-serif" font-size="15" font-weight="600">50 / 100</text>
+
+              <!-- Bar Chart -->
+              <line x1="186" y1="168" x2="394" y2="168" stroke="#C9D6F0" stroke-width="1.4" />
+              <rect x="200" y="92" width="36" height="76" fill="#3B3DBA" />
+              <rect x="268" y="102" width="36" height="66" fill="#0D7DE5" />
+              <rect x="334" y="116" width="36" height="52" fill="#3B3DBA" />
+
+              <!-- Bottom dashboard bars -->
+              <rect x="198" y="182" width="44" height="5.5" rx="2.7" fill="#0D7DE5" />
+              <rect x="198" y="193" width="62" height="5.5" rx="2.7" fill="#3B3DBA" />
+              <rect x="198" y="204" width="42" height="5.5" rx="2.7" fill="#3B3DBA" />
+
+              <rect x="294" y="182" width="36" height="5.5" rx="2.7" fill="#0D7DE5" />
+              <rect x="294" y="193" width="62" height="5.5" rx="2.7" fill="#3B3DBA" />
+              <rect x="294" y="204" width="42" height="5.5" rx="2.7" fill="#3B3DBA" />
+
+              <!-- Potted Plant (Bottom Left) -->
+              <g transform="translate(22, 276)">
+                <path d="M44 74C28 56 14 44 2 40C18 39 34 48 46 68Z" fill="#B5BCF8" />
+                <path d="M48 74C36 46 28 24 22 8C38 24 48 46 52 72Z" fill="#6370DF" />
+                <path d="M52 74C54 46 58 20 66 4C66 28 63 52 57 74Z" fill="#B5BCF8" />
+                <path d="M56 74C66 50 80 30 98 18C87 38 73 56 61 74Z" fill="#4356D6" />
+                <path d="M60 74C74 58 90 50 106 48C90 58 74 67 63 75Z" fill="#B5BCF8" />
+                <path d="M22 74H86L79 112H29L22 74Z" fill="#FFFFFF" stroke="#7B86CE" stroke-width="1.3" />
+              </g>
+
+              <!-- Gray Beanbag Chair -->
+              <path
+                d="M276 322C272 292 296 266 336 258C382 250 434 268 450 308C462 340 454 378 424 386C390 394 306 394 282 380C268 372 278 344 276 322Z"
+                fill="#A6A6A8"
+              />
+              <path d="M432 292C440 322 432 362 414 386" stroke="#7C7C80" stroke-width="1.2" fill="none" />
+
+              <!-- Woman Sitting on Beanbag -->
+              <!-- Hair back flowing down behind shoulder + top bun -->
+              <circle cx="394" cy="172" r="9.5" fill="#0B133B" />
+              <path d="M360 176C356 168 368 164 382 168C398 172 414 196 416 226C418 242 426 252 418 262C408 262 396 244 392 224L360 176Z" fill="#0B133B" />
+              <!-- Neck -->
+              <path d="M369 198H383V214C383 219 369 219 369 214V198Z" fill="#F2B191" />
+              <!-- Face (3/4 front-left) -->
+              <path d="M359 180C359 172 367 169 375 171C382 173 386 181 384 190C382 198 375 202 367 201C360 200 358 190 359 180Z" fill="#F7BEA0" />
+              <!-- Hair front & bang -->
+              <path d="M356 180C356 170 367 165 379 167C388 169 393 177 390 186C386 181 380 178 372 178C365 178 360 182 356 184Z" fill="#0B133B" />
+              <!-- White hoop earring -->
+              <circle cx="387" cy="193" r="3.2" stroke="#FFFFFF" stroke-width="1.2" fill="none" />
+              <!-- Glasses & facial details -->
+              <circle cx="364" cy="186" r="3.4" stroke="#22254C" stroke-width="1" fill="none" />
+              <circle cx="374" cy="186" r="3.4" stroke="#22254C" stroke-width="1" fill="none" />
+              <path d="M367.5 186H370.5M377.5 186H384" stroke="#22254C" stroke-width="1" />
+              <circle cx="364" cy="186" r="0.9" fill="#15183B" />
+              <circle cx="374" cy="186" r="0.9" fill="#15183B" />
+              <path d="M367 194C369 196 372 196 373 194" stroke="#B7755C" stroke-width="1.1" stroke-linecap="round" />
+
+              <!-- Blue T-Shirt -->
+              <path d="M356 212C362 206 382 205 398 212L414 234L398 244L398 278H348L352 240L342 232L356 212Z" fill="#0E7FE8" />
+              <!-- Shirt crease shadow -->
+              <path d="M388 216L398 278" stroke="#0B62B8" stroke-width="1.2" opacity="0.6" />
+
+              <!-- Right arm typing -->
+              <path d="M402 236L410 264L368 270L366 278L416 274C422 273 425 266 422 258L414 230L402 236Z" fill="#F7BEA0" />
+
+              <!-- Dark Navy Pants & Legs -->
+              <path d="M348 274H406C422 288 424 316 398 324L332 324L324 374L304 372L310 306C312 294 324 286 338 286L348 274Z" fill="#0A1A52" />
+              <path d="M312 306L236 374L222 363L292 288C302 278 316 274 332 274" fill="#0A1A52" />
+              <!-- Subtle seam highlights -->
+              <path d="M412 294C414 308 402 318 384 318L334 318" stroke="#5368B8" stroke-width="1" fill="none" />
+              <path d="M318 308L312 372" stroke="#5368B8" stroke-width="1" fill="none" />
+
+              <!-- Left Extended Ankle & Sneaker -->
+              <path d="M225 365L238 375L228 386L214 376L225 365Z" fill="#F2B191" />
+              <path d="M212 372L236 388L225 401L192 376L196 371L212 372Z" fill="#091134" />
+              <path d="M192 376L224 400" stroke="#FFFFFF" stroke-width="2" />
+              <path d="M207 372L211 368M212 376L216 372" stroke="#091134" stroke-width="1.5" stroke-linecap="round" />
+
+              <!-- Right Bent Ankle & Sneaker -->
+              <rect x="307" y="373" width="14" height="12" fill="#F2B191" />
+              <path d="M284 391C290 383 308 382 326 384V396H284V391Z" fill="#091134" />
+              <path d="M284 395H326" stroke="#FFFFFF" stroke-width="2.4" />
+              <path d="M284 391C287 388 292 388 296 393" stroke="#FFFFFF" stroke-width="1.3" fill="none" />
+              <path d="M300 385L302 381M306 384L308 380" stroke="#091134" stroke-width="1.5" stroke-linecap="round" />
+
+              <!-- Laptop on lap with faint circle emblem -->
+              <path d="M286 232L346 234L356 276H294L286 232Z" fill="#4658DF" />
+              <circle cx="321" cy="254" r="6" fill="#3546BF" />
+              <path d="M332 273H374L378 278H294V273H332Z" fill="#3546BF" />
+            </svg>
+
+            <!-- Decorative Chevron Arrows Bottom Left -->
+            <div class="chevron-strip why-chevrons" aria-hidden="true">
+              <svg viewBox="0 0 98 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <use href="#chevron-item" x="0" />
+                <use href="#chevron-item" x="16" />
+                <use href="#chevron-item" x="32" />
+                <use href="#chevron-item" x="48" />
+                <use href="#chevron-item" x="64" />
+                <use href="#chevron-item" x="80" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="feature-cards" id="services">
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="13.5" cy="13.5" r="8.8" fill="#4356D6" />
+                  <path d="M10.5 10.5C11.8 9.2 13.8 8.9 15.5 9.5" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.7" />
+                  <path d="M20 20L27 27" stroke="#4356D6" stroke-width="3.8" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div class="feature-body">
+                <h3 class="feature-title">Regulatory Clarity</h3>
+                <p class="feature-text">
+                  We Decode Complex Compliance Rules Into Simple, Actionable Steps.
+                </p>
+              </div>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M8 4.5C6.6 4.5 5.5 5.6 5.5 7V25C5.5 26.4 6.6 27.5 8 27.5H24C25.4 27.5 26.5 26.4 26.5 25V11.5L19.5 4.5H8Z" fill="#4356D6" />
+                  <path d="M19.5 4.5V11.5H26.5" fill="#9BA6EE" />
+                  <circle cx="16" cy="14.5" r="1.4" fill="#FFFFFF" />
+                  <rect x="14.8" y="17.5" width="2.4" height="6" rx="1.2" fill="#FFFFFF" />
+                </svg>
+              </div>
+              <div class="feature-body">
+                <h3 class="feature-title">Hassle-Free Filings Clarity</h3>
+                <p class="feature-text">
+                  From Registration To Ongoing Reporting—We Manage It End-To-End.
+                </p>
+              </div>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M16 3.5L5.5 7.8V15.2C5.5 21.6 9.9 27.3 16 29.2C22.1 27.3 26.5 21.6 26.5 15.2V7.8L16 3.5Z"
+                    fill="#4356D6"
+                  />
+                  <path
+                    d="M16 6.8L8.5 9.9V15.1C8.5 19.9 11.7 24.1 16 25.7C20.3 24.1 23.5 19.9 23.5 15.1V9.9L16 6.8Z"
+                    stroke="#FFFFFF"
+                    stroke-width="1.3"
+                    opacity="0.72"
+                  />
+                  <circle cx="16" cy="16" r="3.4" stroke="#FFFFFF" stroke-width="1.7" />
+                  <path d="M16 11.2V12.6M16 19.4V20.8M11.2 16H12.6M19.4 16H20.8M12.6 12.6L13.6 13.6M18.4 18.4L19.4 19.4M19.4 12.6L18.4 13.6M13.6 18.4L12.6 19.4" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div class="feature-body">
+                <h3 class="feature-title">Risk Protection</h3>
+                <p class="feature-text">
+                  Stay Ahead Of Audits, Inspections, And Compliance Gaps With Proactive Support.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      const openBtn = document.getElementById('menuOpenBtn');
+      const closeBtn = document.getElementById('menuCloseBtn');
+      const drawer = document.getElementById('mobileDrawer');
+      const backdrop = document.getElementById('drawerBackdrop');
+      const drawerLinks = drawer.querySelectorAll('a');
+
+      function setDrawerOpen(isOpen) {
+        drawer.classList.toggle('is-open', isOpen);
+        backdrop.classList.toggle('is-open', isOpen);
+        document.body.classList.toggle('drawer-locked', isOpen);
+        openBtn.setAttribute('aria-expanded', String(isOpen));
+        drawer.setAttribute('aria-hidden', String(!isOpen));
+        backdrop.setAttribute('aria-hidden', String(!isOpen));
+      }
+
+      openBtn.addEventListener('click', function () {
+        setDrawerOpen(true);
+      });
+
+      closeBtn.addEventListener('click', function () {
+        setDrawerOpen(false);
+      });
+
+      backdrop.addEventListener('click', function () {
+        setDrawerOpen(false);
+      });
+
+      drawerLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          setDrawerOpen(false);
+        });
+      });
+
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && drawer.classList.contains('is-open')) {
+          setDrawerOpen(false);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
